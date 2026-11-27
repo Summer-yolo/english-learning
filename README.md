@@ -1,2 +1,27 @@
-# english-learning
-An English learning website with vocabulary books, custom word lists, and review tools.
+# 词间 · 英语学习
+
+一个基于 React + Vite 的英语单词学习原型，支持导入外部单词书、个人单词分类、背诵卡片和本地保存。
+
+## 本地运行
+
+```bash
+npm install
+npm run dev
+```
+
+## 当前功能
+
+- **两个独立入口**：导入单词书与我的单词，分别管理和背诵。
+- **导入词书**：支持 CSV、TXT、JSON；CSV/TXT 每行可按「英文,中文,音标,例句」排列。JSON 可直接提供单词数组，或使用 `{ "words": [...] }`。
+- **个人词库**：手动添加单词、音标、中文释义和例句；可以创建自定义文件夹。
+- **背诵模式**：揭晓释义后标记“记住了”或“还不熟悉”，也支持跳过。
+- **单词管理**：搜索、语音朗读、移除单词；学习数据通过浏览器 localStorage 保存。
+
+## 导入格式示例
+
+```csv
+word,meaning,phonetic,example
+serendipity,意外发现珍奇事物的本领,/ˌser.ənˈdɪp.ə.ti/,Finding that café was pure serendipity.
+```
+
+> 当前为前端原型：数据保存在当前浏览器中，尚未接入账号、云端同步或在线词书服务。
